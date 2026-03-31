@@ -1,0 +1,48 @@
+{
+    "gymName": "PowerFit Gym",
+    "currency": "BDT",
+    "plans": [
+        {
+            "id": 1,
+            "name": "Basic Plan",
+            "price": 1500,
+            "duration": "1 Month",
+            "popular": false,
+            "features": [
+                "Gym Access (Morning)",
+                "Cardio Area",
+                "Locker Facility",
+                "Free WiFi"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Standard Plan",
+            "price": 3500,
+            "duration": "3 Months",
+            "popular": true,
+            "features": [
+                "Full Day Gym Access",
+                "Cardio + Strength Area",
+                "Locker Facility",
+                "Free WiFi",
+                "1 Personal Trainer Session / Week"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Premium Plan",
+            "price": 6000,
+            "duration": "6 Months",
+            "popular": false,
+            "features": [
+                "24/7 Gym Access",
+                "All Equipment Access",
+                "Locker + Shower Facility",
+                "Diet Plan",
+                "3 Personal Trainer Sessions / Week",
+                "Group Classes (Yoga, Zumba)"
+            ]
+        }  
+    ]
+}
